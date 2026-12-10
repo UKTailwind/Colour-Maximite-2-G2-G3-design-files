@@ -1,0 +1,954 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1009
+  9
+$EXTMAX
+ 10
+134.5
+ 20
+65.6500015258789
+ 30
+0.0
+  9
+$EXTMIN
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$INSUNITS
+ 70
+     4
+  9
+$LUNITS
+ 70
+     2
+  9
+$LUPREC
+ 70
+     4
+  9
+$MEASUREMENT
+ 70
+     1
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+LAYER
+ 70
+     1
+  0
+LAYER
+  2
+0
+ 70
+     0
+ 62
+     7
+  6
+Continuous
+  0
+LAYER
+  2
+Default
+ 70
+     0
+ 62
+    70
+  6
+Continuous
+  0
+ENDTAB
+  0
+TABLE
+  2
+APPID
+ 70
+     1
+  0
+APPID
+  2
+ACAD
+ 70
+     0
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+POLYLINE
+  8
+Default
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+  0
+VERTEX
+  8
+Default
+ 10
+0.0
+ 20
+0.0
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+134.5
+ 20
+0.0
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+134.5
+ 20
+30.65
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+0.0
+ 20
+30.65
+ 42
+0.0
+  0
+SEQEND
+  0
+CIRCLE
+  8
+Default
+ 10
+5.5
+ 20
+17.2
+ 30
+0.0
+ 40
+3.0
+  0
+CIRCLE
+  8
+Default
+ 10
+32.0
+ 20
+10.0
+ 30
+8.0
+ 40
+1.0
+  0
+CIRCLE
+  8
+Default
+ 10
+35.5
+ 20
+10.0
+ 30
+8.0
+ 40
+1.0
+  0
+CIRCLE
+  8
+Default
+ 10
+89.0
+ 20
+15.6
+ 30
+0.0
+ 40
+2.5
+  0
+CIRCLE
+  8
+Default
+ 10
+112.9
+ 20
+13.8
+ 30
+0.0
+ 40
+3.0
+  0
+POLYLINE
+  8
+Default
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+  0
+VERTEX
+  8
+Default
+ 10
+95.5
+ 20
+11.0
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+104.5
+ 20
+11.0
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+104.5
+ 20
+14.0
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+95.5
+ 20
+14.0
+ 42
+0.0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Default
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+  0
+VERTEX
+  8
+Default
+ 10
+20.5
+ 20
+6.0
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+15.5
+ 20
+6.0
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+15.5
+ 20
+15.0
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+29.5
+ 20
+15.0
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+29.5
+ 20
+6.0
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+24.5
+ 20
+6.0
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+24.5
+ 20
+7.0
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+20.5
+ 20
+7.0
+ 42
+0.0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Default
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+  0
+VERTEX
+  8
+Default
+ 10
+46.0
+ 20
+6.0
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+51.2
+ 20
+6.0
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+51.2
+ 20
+15.0
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+37.2
+ 20
+15.0
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+37.2
+ 20
+6.0
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+42.0
+ 20
+6.0
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+42.0
+ 20
+7.0
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+46.0
+ 20
+7.0
+ 42
+0.0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Default
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+  0
+VERTEX
+  8
+Default
+ 10
+54.0
+ 20
+10.5
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+80.0
+ 20
+10.5
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+80.0
+ 20
+14.7
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+54.0
+ 20
+14.7
+ 42
+0.0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Default
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+  0
+VERTEX
+  8
+Default
+ 10
+0.0
+ 20
+35.0
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+134.5
+ 20
+35.0
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+134.5
+ 20
+65.65
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+0.0
+ 20
+65.65
+ 42
+0.0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Default
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+  0
+VERTEX
+  8
+Default
+ 10
+108.55
+ 20
+45.95
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+114.05
+ 20
+45.95
+ 42
+0.4142135623731
+  0
+VERTEX
+  8
+Default
+ 10
+116.05
+ 20
+47.95
+ 42
+0.4142135623731
+  0
+VERTEX
+  8
+Default
+ 10
+116.05
+ 20
+47.95
+ 42
+0.4142135623731
+  0
+VERTEX
+  8
+Default
+ 10
+114.05
+ 20
+49.95
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+108.55
+ 20
+49.95
+ 42
+0.4142135623731
+  0
+VERTEX
+  8
+Default
+ 10
+106.55
+ 20
+47.95
+ 42
+0.4142135623731
+  0
+VERTEX
+  8
+Default
+ 10
+106.55
+ 20
+47.95
+ 42
+0.4142135623731
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Default
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+  0
+VERTEX
+  8
+Default
+ 10
+100.5
+ 20
+47.5
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+104.0
+ 20
+47.5
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+104.0
+ 20
+51.0
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+100.5
+ 20
+51.0
+ 42
+0.0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Default
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+  0
+VERTEX
+  8
+Default
+ 10
+117.25
+ 20
+47.0
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+131.25
+ 20
+47.0
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+131.25
+ 20
+62.0
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+117.25
+ 20
+62.0
+ 42
+0.0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Default
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+  0
+VERTEX
+  8
+Default
+ 10
+14.0
+ 20
+46.75
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+23.5
+ 20
+46.75
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+26.5
+ 20
+48.75
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+26.5
+ 20
+53.75
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+11.0
+ 20
+53.75
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+11.0
+ 20
+48.75
+ 42
+0.0
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Default
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+  0
+VERTEX
+  8
+Default
+ 10
+38.0
+ 20
+50.5
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+29.5
+ 20
+50.5
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+29.5
+ 20
+46.2
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+38.0
+ 20
+46.2
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+38.0
+ 20
+46.2
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+98.0
+ 20
+46.2
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+98.0
+ 20
+55.7
+ 42
+0.0
+  0
+VERTEX
+  8
+Default
+ 10
+38.0
+ 20
+55.7
+ 42
+0.0
+  0
+SEQEND
+  0
+ENDSEC
+  0
+EOF
